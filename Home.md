@@ -1,0 +1,1 @@
+Trailmaker is an app for viewing points of interest in an area. It's a Visual Studio with Apache Cordova project - https://github.com/jcallinan/trailmaker/tree/master/TrailMaker , and a website for administering the content - https://github.com/jcallinan/trailmaker/tree/master/www.
